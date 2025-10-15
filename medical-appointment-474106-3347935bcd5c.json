@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "medical-appointment-474106",
+  "private_key_id": "3347935bcd5c67c7b4f4d97dcf46955b26680740",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCYV4AoeeVNMEtR\nH2fdHjITR47BKlYhhSsKYGkVbwYF7MleUPBaktcioVZr9rMNgzFJAjTMjkouFWDw\nEX42A3HG0oHzqy9GaXweYphlr393zcSwHJFU+mkOzrC+Kyp/nfCQNm8Q1oDTbZJF\nlCxRDgKzSKl3AHv+ZGnLUavnEfR9ZMHniUhI5Hhdq91Dsvi82zKBI+nMf5PALRSQ\nZY5cZFkH4LBvIJVlw/ZIfa8D0O9GIyTWqdRL9opDXdl8bEjSrR5/1Wmi0VkolZQN\nT4XvtXuKXBaIes6MXtTMAFfFLKSIxMyVLJ9rGjRBV755+2bXX2pRbzJ5wupakbWJ\nh4ML7EndAgMBAAECggEAB1f5C4OZ56K6IinC56F77p9GqXvYMO1T9VJPcxDXrtgm\nMSjyrlMPEkkTKKR43ik+DuYh099jOQtWEZWuSn3X30867S2cbblKLH2oGXUOF6En\nVZwAplmJ4oSiUzUOfZ4/G67cEVbLfbf10utBI1trCufe3SfFm4mxxeDSgO4hbtNd\nAakGYVokdZA0coETI39hRJo3TiBqiCg4mEvc9FsqSZVk+nSnr+tRlCgQTuHNHm+x\noCCwCX1zosPiSZb8OFceYXL4xyQzhiNEy+yW8j3KjVv0Jc65ArfKsrGy9jKLZwvP\nj7R4ACMaCfh0TmnQs6rVieHsRnweCJqTGDz+sW9F6wKBgQDTUDCmW1W1ylLBvs6Z\nVuzhfKnCONMybkB67nSJgggi1rPYzysm3gbHXvY3dRwqB59ZkwltT0FR3u748k0l\n/7Rvd/F20ClCPi/ughovLCQ7xLjvPx6M6nk7V+EkYZe+bsiqADYXpCTp/29Z4PHV\neq1A8bq+7wZFmCwlNkBGewXcGwKBgQC4jsn3F4H16Roq1DW3z4hTpY3nt+fxnEBW\ntDBX13xEEa3e1N+4g1ECqh773v08pOdDNoUq7ud/KaXjaZx1BF+9UmOOipjTF7YQ\nwfj8W0mw0uFCPlg5qsTDyeFassMCjdU8hc60FndZz1VvVXOzK+rE/cqbV6GZrLes\np9iaeifhZwKBgQC2Bs/Bnc/ZRy2+o6TIRi7Lll2NZvHW8U4uFxbgFNj5WcWWr+7W\nDk/8kfq6jvDx65sCyDxIowr7gXSNkfuPDhPaKZIg7PN9kqArbnsrw3R6390GinLA\npIJF8k+IzWCvtDK67m+qMcVypIzA+ZqYcJKp7REWxEO803bDn1YC4JqNnQKBgCra\nNLjjw3BG1KWXKnXogR3y9dUU1Y07G5FGO2daCGeBt15jDSM5kmjM+W7AIwqeu3fW\nw+rpF+Vl1TfNgN+GyXgbFjS1p7Bz8/lGILrvs1eUT2tjMHcLWK6hRGsb0L3aEuX/\np7QW91VqF8tHCxtSGivtRcr1+PbGrMsxGdEchgAHAoGAAq4qe7KC10MrCNlFAEan\nKMtdR2Zh5O1sXJukN74G+GcO4XcbMcADM6DmdJY020lB7zS7y2MVWmmLC2aJdV1x\ntdXnZ4KODVHSpJRd7RZ86nmevVLaUnpd9X6uM+fuwWe0YfR/TrtvjQAta3mNn/0J\npMxaARHTyBwMsGg7H31rdAo=\n-----END PRIVATE KEY-----\n",
+  "client_email": "medical-appointment@medical-appointment-474106.iam.gserviceaccount.com",
+  "client_id": "106638945423913306932",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/medical-appointment%40medical-appointment-474106.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
